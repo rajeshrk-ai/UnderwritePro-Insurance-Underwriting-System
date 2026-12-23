@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UnderwritePro | Insurance Underwriting System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">U</div><div><strong>UnderwritePro</strong><small>INSURANCE WORKSPACE</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="navigation">
+      <button class="nav-link active" data-page="dashboard"><span>▦</span> Dashboard</button>
+      <button class="nav-link" data-page="applications"><span>▤</span> Applications</button>
+      <button class="nav-link" data-page="risk"><span>◈</span> Risk Assessment</button>
+      <button class="nav-link" data-page="guidelines"><span>☷</span> Guidelines</button>
+      <button class="nav-link" data-page="decisions"><span>✓</span> Decisions</button>
+      <button class="nav-link" data-page="policies"><span>▣</span> Policy Issuance</button>
+      <button class="nav-link" data-page="documents"><span>▧</span> Documents</button>
+      <button class="nav-link" data-page="reports"><span>▥</span> Reports</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="avatar">UA</div><div><strong>Underwriting Admin</strong><small>Administrator</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="menu-btn" id="menuBtn">☰</button><div><span class="eyebrow">INSURANCE OPERATIONS</span><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><span class="date-chip" id="today"></span><button class="primary-btn" id="quickAdd">＋ New Application</button></div></header>
+    <div class="content" id="content"></div>
+    <footer>UnderwritePro <span>•</span> Insurance Underwriting System <span>•</span> Demo workspace</footer>
+  </main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop"><section class="modal"><div class="modal-head"><h2 id="modalTitle">New Application</h2><button class="icon-btn" id="closeModal">×</button></div><form id="applicationForm">
+<label>Applicant name<input name="name" required placeholder="e.g. Alex Morgan"></label>
+<div class="form-grid"><label>Policy type<select name="type"><option>Life Insurance</option><option>Health Insurance</option><option>Vehicle Insurance</option><option>Home Insurance</option></select></label><label>Coverage amount (₹)<input name="coverage" type="number" min="1000" required placeholder="500000"></label></div>
+<label>Occupation<input name="occupation" placeholder="e.g. Teacher"></label>
+<label>Health / risk notes<textarea name="notes" rows="3" placeholder="Add relevant assessment notes"></textarea></label>
+<div class="modal-actions"><button type="button" class="secondary-btn" id="cancelModal">Cancel</button><button class="primary-btn" type="submit">Save Application</button></div>
+</form></section></div>
+<script src="script.js"></script>
+</body></html>
